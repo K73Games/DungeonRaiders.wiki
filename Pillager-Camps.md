@@ -1,7 +1,7 @@
-### Pillager Camps  
+## Pillager Camps  
 These structures are uncommon but generate just about anywhere. These camps have pillagers residing in them with their usual loot however the larger camps also have loot that has been taken from the villagers! Raid their camps for some decent loot!  
 
-## View Loot Tables (WIP)
+### View Loot Tables (WIP)  
 
 ###### Pillager Camp 1
 ![Pillager1](https://github.com/user-attachments/assets/96d5a912-8c9d-476c-a5f0-ae0af636f9b0)  
