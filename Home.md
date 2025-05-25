@@ -3,6 +3,23 @@
 ## Welcome to the Dungeon Raiders Wiki!  
 ###### Finally!  
 
+### Categories
+* [Dungeons](Dungeons)
+* [Structures](Structures)
+* [Blocks & Decor](Blocks)
+* [Items](Items)
+* [Mobs](Mobs)
+
+### Download Now
+* [CurseForge Download](https://www.curseforge.com/minecraft-bedrock/addons/dungeon-raiders)
+* [MCPEDL Download](https://mcpedl.com/dungeon-raiders/)
+
+### Join our Discord!
+* [Discord Server](https://discord.gg/vZ9xv8Qssu)
+
+### Support Us!
+* [Support Us](Support-Us)
+
 ##### Note: This Wiki is a work in progress. There may be missing or outdated info. Sorry!
 
 
