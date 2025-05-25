@@ -1,5 +1,5 @@
 **Dungeon Raiders**
-* [Home](placeholder)
+* [Home](wiki)
 
 **Categories**
 * [Dungeons](placeholder)
