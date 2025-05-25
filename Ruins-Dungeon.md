@@ -18,5 +18,5 @@ An uncommon dungeon that can be found anywhere in the overworld with a total of 
 ###### Ruins Dungeon Floor 3 Example
 ![Ruins3 3](https://github.com/user-attachments/assets/bb01e807-7cb0-470d-860b-66d784d01b88)
 
-[Return to Dungeons](Dungeons)
+[Return to Dungeons](Dungeons)  
 [Return to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
