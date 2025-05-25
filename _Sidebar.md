@@ -3,10 +3,10 @@
 
 **Categories**
 * [Dungeons](Dungeons)
-* [Structures](placeholder)
-* [Blocks & Decor](placeholder)
-* [Items](placeholder)
-* [Mobs](placeholder)
+* [Structures](Structures)
+* [Blocks & Decor](Blocks)
+* [Items](Items)
+* [Mobs](Mobs)
 
 **External Links**
 * [CurseForge Download](https://www.curseforge.com/minecraft-bedrock/addons/dungeon-raiders)
