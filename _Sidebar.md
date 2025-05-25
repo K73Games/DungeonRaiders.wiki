@@ -1,5 +1,5 @@
 **Dungeon Raiders**
-* [Home](wiki)
+* [Home](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
 
 **Categories**
 * [Dungeons](placeholder)
