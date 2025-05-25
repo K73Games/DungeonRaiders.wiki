@@ -1,0 +1,11 @@
+## Support Us!
+
+The only way to support us is by subscribing to our YouTube Channels. Lame right? 
+At the moment we don't wish to take donations of any kind.
+Dungeon Raiders is a passion project and we just wanted to share it with you guys.
+Anyways, Thank You for your support!
+
+[Support G4](https://www.youtube.com/@user-ft7bm6gg8b)
+[Support K73](https://www.youtube.com/@K73Games)
+
+[Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
