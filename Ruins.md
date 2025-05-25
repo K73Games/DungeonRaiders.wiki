@@ -6,4 +6,7 @@ These structures are common and will generate just about anywhere and vary in si
 ###### Ruins Example 2
 ![RuinsStructure2](https://github.com/user-attachments/assets/8e6ed6d5-dfc5-4ac6-857a-e85ba9594691)  
 ###### Ruins Example 3
-![RuinsStructure3](https://github.com/user-attachments/assets/998cf51f-b8c3-41ab-913e-db8e841919ee)
+![RuinsStructure3](https://github.com/user-attachments/assets/998cf51f-b8c3-41ab-913e-db8e841919ee)  
+
+[Return to Structures](Structures)  
+[Return to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
