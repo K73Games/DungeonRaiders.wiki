@@ -2,7 +2,7 @@
 * [Home](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
 
 **Categories**
-* [Dungeons](dungeons)
+* [Dungeons](Dungeons)
 * [Structures](placeholder)
 * [Blocks & Decor](placeholder)
 * [Items](placeholder)
