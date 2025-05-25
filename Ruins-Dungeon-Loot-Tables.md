@@ -88,6 +88,6 @@
 ## Treasure Pots
 
 ***
-[Back to Ruins Dungeon]()  
-[Back to Dungeons]()  
-[Back to Home Page]()
+[Back to Ruins Dungeon](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon)  
+[Back to Dungeons](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Dungeons)  
+[Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
