@@ -3,8 +3,7 @@
 ## Welcome to the Dungeon Raiders Wiki!  
 ###### Finally!  
 
-#### Note: This Wiki is a work in progress. There may be missing or outdated info.
-###### Sorry!
+##### Note: This Wiki is a work in progress. There may be missing or outdated info. Sorry!
 
 
 
