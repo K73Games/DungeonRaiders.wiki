@@ -131,6 +131,7 @@
 | ![apple_golden](https://github.com/user-attachments/assets/20b310ba-1885-4c78-a9d0-50c557f177fe) Golden Apple | 22.58% (1)|
 | ![enchanted_golden_apple](https://github.com/user-attachments/assets/8f9e7701-6887-4357-8819-4b59c5c134b8) Enchanted Golden Apple | 12.90% (1)|
 ***
+[Back to Top](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon-Loot-Tables#barrel-loot)
 [Back to Ruins Dungeon](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon)  
 [Back to Dungeons](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Dungeons)  
 [Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
