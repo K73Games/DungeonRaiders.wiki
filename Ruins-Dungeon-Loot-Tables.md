@@ -120,7 +120,14 @@
 | ![enchanted_golden_apple](https://github.com/user-attachments/assets/8f9e7701-6887-4357-8819-4b59c5c134b8) Enchanted Golden Apple | 0% | 0% | 1.98% (1)|
 ***
 ## Treasure Pots
-
+#### Items
+##### 1 Roll Guaranteed (3rd Floor Only)
+| Item | Drop Chance (3rd Floor) |
+| ----------- | :-----------: |
+| ![emerald](https://github.com/user-attachments/assets/75311a12-3499-42d8-a91c-3f5e7a78f7f3) Emerald | 32.26% (2-4)|
+| ![diamond](https://github.com/user-attachments/assets/7688176b-54ea-465a-8ebd-492339dafa4e) Diamond | 32.26% (2-3)|
+| ![apple_golden](https://github.com/user-attachments/assets/20b310ba-1885-4c78-a9d0-50c557f177fe) Golden Apple | 22.58% (1)|
+| ![enchanted_golden_apple](https://github.com/user-attachments/assets/8f9e7701-6887-4357-8819-4b59c5c134b8) Enchanted Golden Apple | 12.90% (1)|
 ***
 [Back to Ruins Dungeon](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon)  
 [Back to Dungeons](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Dungeons)  
