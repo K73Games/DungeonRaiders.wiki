@@ -8,4 +8,9 @@ Anyways, Thank You for your support!
 * [Subscribe to G4](https://www.youtube.com/@user-ft7bm6gg8b)  
 * [Subscribe to K73](https://www.youtube.com/@K73Games)  
 
-[Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)
+[Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)  
+
+***
+**Dungeon Raiders Wiki**  
+**Last Updated:** 5/24/2025  
+**Latest Addon Update:** v1.0.6 | -/--/2025
