@@ -14,4 +14,4 @@
 * [Discord Server](https://discord.gg/vZ9xv8Qssu)
 
 **Support Us**
-* [Support Us](Support)
+* [Support Us](Support-Us)
