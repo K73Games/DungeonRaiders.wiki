@@ -1,6 +1,5 @@
+[Go to Bottom](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon-Loot-Tables#1-roll-guaranteed-3rd-floor-only)  
 ## Barrel Loot  
-
-[Go to Bottom](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki/Ruins-Dungeon-Loot-Tables#1-roll-guaranteed-3rd-floor-only)
 
 #### Items
 ##### 1 - 3 Rolls (1st Floor) | 1 - 3 Rolls (2nd Floor) | 2 - 4 Rolls (3rd Floor)
