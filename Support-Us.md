@@ -8,6 +8,7 @@ Anyways, Thank You for your support!
 
 * [Subscribe to G4](https://www.youtube.com/@user-ft7bm6gg8b)  
 * [Subscribe to K73](https://www.youtube.com/@K73Games)  
+###### Who the hell is that guy? ^  
 
 [Back to Home Page](https://github.com/K73Games/Dungeon-Raiders-Wiki/wiki)  
 
