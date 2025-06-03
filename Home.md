@@ -18,7 +18,7 @@
 * [Discord Server](https://discord.gg/vZ9xv8Qssu)
 
 ### Support Us!
-* [Support Us](Support-Us)
+* [Support Us!](Support-Us)
 
 ##### Note: This Wiki is a work in progress. There may be missing or outdated info. Sorry!
 
