@@ -13,6 +13,12 @@
 
 <h1 align="center">Blocks
 
+<h1 align="center">Mobs
+
+<h1 align="center">Structures
+
+<h1 align="center">Effects
+
 
 
 
