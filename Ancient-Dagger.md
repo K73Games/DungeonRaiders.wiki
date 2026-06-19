@@ -10,8 +10,7 @@ Repaired with Ancient Ingot for 25% durability
 
 Special Ability - 50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
 
-Link Lol - Link - Lol
-
-
 ### History
 - v1.0.0 - Added.
+
+[Back to Main Page](https://github.com/K73Games/DungeonRaiders/wiki)
