@@ -5,7 +5,7 @@
 ### Stats: 
 * Attack - +6
 * Durability - 753
-* Enchantable? - Yes
+* Enchantable? - Yes, Value 14
 * Repairable? - Yes, with an Ancient Ingot
 
 ### Special Ability 
