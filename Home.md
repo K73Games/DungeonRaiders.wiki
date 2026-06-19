@@ -7,7 +7,21 @@
 
 <h1 align="center">Blocks
 
+<h3 align="center">Decorative
+
+<h3 align="center">Functional
+
+<h3 align="center">Lootable
+
+<h3 align="center">Spawners
+
+<h3 align="center">Vaults
+
 <h1 align="center">Effects
+
+<h3 align="center">Buffs
+
+<h3 align="center">Debuffs
 
 <h1 align="center">Items
 
