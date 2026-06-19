@@ -15,7 +15,7 @@ Does a Slash Attack that does 3 Area Damage. Cooldown 3 seconds.
 <img width="704" height="304" alt="g4_ancient_sword" src="https://github.com/user-attachments/assets/808e55cc-a68a-4187-9b18-5bd0780ae5e8" />
 
 ### Crafting Materials
-* Stick x1
+* <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x1
 * Ancient Ingot x2
 
 ### History
