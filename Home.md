@@ -11,13 +11,29 @@
 
 <h1 align="center">Items
 
+<h3 align="center">Armor
+
+<h3 align="center">Consumables
+
+<h3 align="center">Materials
+
+<h3 align="center">Trinkets
+
 <h3 align="center">
   <a href="https://github.com/K73Games/DungeonRaiders/wiki/Weapons">Weapons</a>
 </h3>
 
 <h1 align="center">Mobs
 
+<h3 align="center">Bosses
+
+<h3 align="center">Hostile
+
+<h3 align="center">Passive
+
 <h1 align="center">Structures
+
+<h3 align="center">Dungeons
 
 
 
