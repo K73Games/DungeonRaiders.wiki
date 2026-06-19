@@ -1,11 +1,11 @@
 ![DR-LOGO](https://github.com/user-attachments/assets/4e5a3d5c-5b43-497d-800a-86607592cdb4)
-### <p align="center">Welcome to the Dungeon Raiders Wiki!</p>
+<h2 align="center">Welcome to the Dungeon Raiders Wiki!</h2>
 
-#### <p align="center">FINALLY!</p>
+#<h6 align="center">FINALLY!</h6>
 
-### <p align="center">We hope you enjoy!</p>
+<h2 align="center">We hope you enjoy!</h2>
 
-# <p align="center">ITEMS</p>
+<h1 align="center">ITEMS</p>
 # [Weapons](https://github.com/K73Games/DungeonRaiders/wiki/Weapons)
 
 
