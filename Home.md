@@ -5,19 +5,19 @@
 
 <h3 align="center">We hope you enjoy!
 
+<h1 align="center">Blocks
+
+<h1 align="center">Effects
+
 <h1 align="center">Items
 
 <h3 align="center">
   <a href="https://github.com/K73Games/DungeonRaiders/wiki/Weapons">Weapons</a>
 </h3>
 
-<h1 align="center">Blocks
-
 <h1 align="center">Mobs
 
 <h1 align="center">Structures
-
-<h1 align="center">Effects
 
 
 
