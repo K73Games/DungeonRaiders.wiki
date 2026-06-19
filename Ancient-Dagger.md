@@ -11,6 +11,8 @@
 ### Special Ability 
 50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
 
+### Crafting Recipe
+
 ### History
 - v1.0.0 - Added.
 
