@@ -15,7 +15,7 @@
 <img width="704" height="304" alt="g4_ancient_waraxe" src="https://github.com/user-attachments/assets/a933dea2-1109-49a1-92eb-2e895c0d56c0" />
 
 ### Crafting Materials
-* Stick x2
+* <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x2
 * Ancient Ingot x3
 
 ### History
