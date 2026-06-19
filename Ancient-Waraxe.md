@@ -13,6 +13,9 @@
 
 ### Crafting Recipe
 <img width="704" height="304" alt="g4_ancient_waraxe" src="https://github.com/user-attachments/assets/a933dea2-1109-49a1-92eb-2e895c0d56c0" />
+### Crafting Materials
+* Stick x2
+* Ancient Ingot x3
 
 ### History
 - v1.0.0 - Added.
