@@ -9,7 +9,7 @@
 * Repairable? - Yes, with an Ancient Ingot
 
 ### Special Ability 
-Does a Slash Attack that does 3 Area Damage. Cooldown 3 seconds.
+Does a Slash Attack that does 3 Area Damage. Cooldown of 3 seconds.
 
 ### Crafting Recipe
 <img width="704" height="304" alt="g4_ancient_sword" src="https://github.com/user-attachments/assets/808e55cc-a68a-4187-9b18-5bd0780ae5e8" />
