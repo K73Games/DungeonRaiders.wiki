@@ -1,3 +1,3 @@
 # Items
-# Ancient Ingot
-# Silver Ingot
+* # Ancient Ingot
+* # Silver Ingot
