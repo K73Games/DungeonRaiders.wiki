@@ -5,7 +5,7 @@
 
 <h2 align="center">We hope you enjoy!
 
-<h1 align="center">Items<\h1>
+<h1 align="center">Items
 
 # [Weapons](https://github.com/K73Games/DungeonRaiders/wiki/Weapons)
 
