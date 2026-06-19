@@ -17,10 +17,9 @@
 
 ### Crafting Materials
 * <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x1
-* <img width="16" height="16" alt="frozen_steel_ingot" src="https://github.com/user-attachments/assets/b2d8dce8-ba81-484a-9a22-ae7df7ccac3f" />
- Frozen Steel Ingot x1
+* <img width="16" height="16" alt="frozen_steel_ingot" src="https://github.com/user-attachments/assets/b2d8dce8-ba81-484a-9a22-ae7df7ccac3f" /> Frozen Steel Ingot x1
 
 ### History
-- v1.0.0 - Added.
+- v1.2.0 - Added.
 
 [Back to Weapons Page](https://github.com/K73Games/DungeonRaiders/wiki/Weapons) - [Back to Main Page](https://github.com/K73Games/DungeonRaiders/wiki)
