@@ -5,7 +5,7 @@
 
 <h3 align="center">We hope you enjoy!
 
-<h1 align="center">Blocks
+<h1 align="center">-+- Blocks -+-
 
 <h3 align="center">Decorative
 
@@ -17,13 +17,13 @@
 
 <h3 align="center">Vaults
 
-<h1 align="center">Effects
+<h1 align="center">-+- Effects -+-
 
 <h3 align="center">Buffs
 
 <h3 align="center">Debuffs
 
-<h1 align="center">Items
+<h1 align="center"> -+- Items -+-
 
 <h3 align="center">Armor
 
@@ -37,7 +37,7 @@
   <a href="https://github.com/K73Games/DungeonRaiders/wiki/Weapons">Weapons</a>
 </h3>
 
-<h1 align="center">Mobs
+<h1 align="center"> -+- Mobs -+-
 
 <h3 align="center">Bosses
 
@@ -45,9 +45,11 @@
 
 <h3 align="center">Passive
 
-<h1 align="center">Structures
+<h1 align="center"> -+- Structures -+-
 
 <h3 align="center">Dungeons
+
+<h3 align="center">Structures
 
 
 
