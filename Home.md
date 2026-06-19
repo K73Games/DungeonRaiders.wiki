@@ -7,9 +7,9 @@
 
 <h1 align="center">Items
 
-<h1 align="center">
+<h3 align="center">
   <a href="https://github.com/K73Games/DungeonRaiders/wiki/Weapons">Weapons</a>
-</h1>
+</h3>
 
 
 
