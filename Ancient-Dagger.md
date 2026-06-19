@@ -14,4 +14,4 @@ Link Lol - Link - Lol
 
 
 ### History
-- Added.
+- v1.0.0 - Added.
