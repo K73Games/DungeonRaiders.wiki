@@ -2,7 +2,7 @@
 
 <img width="128" height="128" alt="resizeplus_ancient_dagger" src="https://github.com/user-attachments/assets/f33df56d-829a-4de7-8a5b-de54a87b03f7" />
 
-Attack - +4
+Attack - +4 $${\color{red}+4}$$
 Durability - 581
 Enchantable? - Yes
 
