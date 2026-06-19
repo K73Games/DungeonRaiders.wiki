@@ -6,10 +6,10 @@
 * Attack - +4
 * Durability - 581
 * Enchantable? - Yes
+* Repairable? - Yes, with an Ancient Ingot
 
-Repaired with Ancient Ingot for 25% durability
-
-Special Ability - 50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
+### Special Ability 
+50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
 
 ### History
 - v1.0.0 - Added.
