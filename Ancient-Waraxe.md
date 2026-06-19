@@ -16,7 +16,7 @@
 
 ### Crafting Materials
 * <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x2
-* <img width="16" height="16" alt="ancient_ingot" src="https://github.com/user-attachments/assets/12eae68d-ceb5-4b77-9c80-4fdbc97a3955" /> Ancient Ingot x3
+* <img width="16" height="16" alt="ancient_ingot" src="https://github.com/user-attachments/assets/df451c16-f047-44b6-889c-b8ce3ca11fc7" /> Ancient Ingot x3
 
 ### History
 - v1.0.0 - Added.
