@@ -12,6 +12,7 @@
 50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
 
 ### Crafting Recipe
+<img width="632" height="232" alt="g4_1" src="https://github.com/user-attachments/assets/db8b60dd-7f57-47e6-bdc3-e225596fc7bc" />
 
 ### History
 - v1.0.0 - Added.
