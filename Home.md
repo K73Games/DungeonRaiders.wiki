@@ -5,7 +5,7 @@
 
 ### <p align="center">We hope you enjoy!</p>
 
-# **<p align="center">ITEMS</p>**
+# <p align="center">ITEMS</p>
 # [Weapons](https://github.com/K73Games/DungeonRaiders/wiki/Weapons)
 
 
