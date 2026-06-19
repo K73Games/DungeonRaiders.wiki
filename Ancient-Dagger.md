@@ -15,8 +15,7 @@
 <img width="632" height="232" alt="g4_1" src="https://github.com/user-attachments/assets/db8b60dd-7f57-47e6-bdc3-e225596fc7bc" />
 
 ### Crafting Materials
-* 
-<img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" />
+* <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" />
 Stick x1
 * Ancient Ingot x1
 
