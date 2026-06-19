@@ -1,6 +1,6 @@
 # Ancient Dagger
 Sprite: 
-<img width="64" height="64" alt="ancient_dagger" src="https://github.com/user-attachments/assets/ee1d4d7d-7ee3-459e-b2c4-0b2a70c2fa75" />
+<img width="16" height="16" alt="ancient_dagger" src="https://github.com/user-attachments/assets/ee1d4d7d-7ee3-459e-b2c4-0b2a70c2fa75" />
 
 Dur - 581
 4 Dmg
