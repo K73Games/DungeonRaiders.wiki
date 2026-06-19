@@ -9,7 +9,7 @@
 * Repairable? - Yes, with an Silver Ingot
 
 ### Special Ability 
-15% chance to apply Bleed for 4 seconds. Max stack of 2.
+15% chance to apply Bleed for 4 seconds. Can stack up to 2 times.
 
 ### Crafting Recipe
 
