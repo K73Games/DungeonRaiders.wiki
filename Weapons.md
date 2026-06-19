@@ -1,5 +1,7 @@
 # Weapons List
 
-## [Ancient Dagger](https://github.com/K73Games/DungeonRaiders/wiki/Ancient-Dagger) <img width="64" height="64" alt="resizeplus_ancient_dagger (1)" src="https://github.com/user-attachments/assets/c15491a8-2189-412a-92d4-0473e2cea0c9" />
+<img width="32" height="32" alt="resizeplus_ancient_dagger (2)" src="https://github.com/user-attachments/assets/06cf3237-ab0b-4f03-8f1a-bea396645dae" /> 
+# [Ancient Dagger](https://github.com/K73Games/DungeonRaiders/wiki/Ancient-Dagger)
+
 
 [Back to Main Page](https://github.com/K73Games/DungeonRaiders/wiki)
