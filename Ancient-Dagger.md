@@ -4,7 +4,9 @@
 
 ### Stats: 
 Attack - +4
+
 Durability - 581
+
 Enchantable? - Yes
 
 Repaired with Ancient Ingot for 25% durability
