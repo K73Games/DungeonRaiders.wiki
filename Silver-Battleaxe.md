@@ -9,7 +9,7 @@
 * Repairable? - Yes, with an Silver Ingot
 
 ### Special Ability 
-25% chance to execute mobs below 10 HP.
+25% chance to Execute mobs below 10 HP.
 
 ### Crafting Recipe
 <img width="704" height="304" alt="silver_battleaxe_recipe" src="https://github.com/user-attachments/assets/d2e00227-c94e-49c0-b056-b4871a49d2ed" />
