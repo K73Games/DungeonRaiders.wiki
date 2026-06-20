@@ -9,7 +9,7 @@
 * Repairable? - Yes, with a Frozen Steel Ingot
 
 ### Special Ability 
-50% chance to apply Bleed for 4 seconds. Can stack up to 3 times.
+7% chance to apply Fury to the player.
 
 ### Crafting Recipe
 
