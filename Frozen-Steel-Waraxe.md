@@ -16,8 +16,8 @@
 <img width="704" height="304" alt="frozen_steel_waraxe_recipe" src="https://github.com/user-attachments/assets/d1513c54-1569-4975-90ac-d4458b0ccfa5" />
 
 ### Crafting Materials
-* <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x1
-* <img width="16" height="16" alt="frozen_steel_ingot" src="https://github.com/user-attachments/assets/b2d8dce8-ba81-484a-9a22-ae7df7ccac3f" /> Frozen Steel Ingot x1
+* <img width="16" height="16" alt="stick" src="https://github.com/user-attachments/assets/57a3ea7f-7386-4ab6-b552-f69f64bee615" /> Stick x2
+* <img width="16" height="16" alt="frozen_steel_ingot" src="https://github.com/user-attachments/assets/b2d8dce8-ba81-484a-9a22-ae7df7ccac3f" /> Frozen Steel Ingot x3
 
 ### History
 - v1.2.0 - Added.
