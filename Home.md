@@ -29,7 +29,9 @@
 
 <h3 align="center">Consumables
 
-<h3 align="center">Materials
+<h3 align="center">
+  <a href="https://github.com/K73Games/DungeonRaiders/wiki/Materials">Materials</a>
+</h3>
 
 <h3 align="center">Trinkets
 
